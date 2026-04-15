@@ -120,7 +120,7 @@ We are grateful for the following exchanges that support the development and mai
 | [Gate.io](https://elevate-trading.com/exchanges/gate-io/) | CLOB CEX | Spot, Perpetual | `gate_io`, `gate_io_perpetual` | [![Sign up for Gate.io using ElevateTrading's referral link for a 20% discount!](https://img.shields.io/static/v1?label=Fee&message=%2d20%25&color=orange)](https://www.gate.io/referral/invite/HBOTGATE_0_103) |
 | [HTX (Huobi)](https://elevate-trading.com/exchanges/htx/) | CLOB CEX | Spot | `htx` | [![Sign up for HTX using ElevateTrading's referral link for a 20% discount!](https://img.shields.io/static/v1?label=Fee&message=%2d20%25&color=orange)](https://www.htx.com.pk/invite/en-us/1h?invite_code=re4w9223) |
 | [Hyperliquid](https://elevate-trading.com/exchanges/hyperliquid/) | CLOB DEX | Spot, Perpetual | `hyperliquid`, `hyperliquid_perpetual` | - |
-| [KuCoin](https://elevate-trading.com/exchanges/kucoin/) | CLOB CEX | Spot, Perpetual | `kucoin`, `kucoin_perpetual` | [![Sign up for Kucoin using ElevateTrading's referral link for a 20% discount!](https://img.shields.io/static/v1?label=Fee&message=%2d20%25&color=orange)](https://www.kucoin.com/r/af/hummingbot) |
+| [KuCoin](https://elevate-trading.com/exchanges/kucoin/) | CLOB CEX | Spot, Perpetual | `kucoin`, `kucoin_perpetual` | [![Sign up for Kucoin using ElevateTrading's referral link for a 20% discount!](https://img.shields.io/static/v1?label=Fee&message=%2d20%25&color=orange)](https://www.kucoin.com/r/af/elevatetrading) |
 | [OKX](https://elevate-trading.com/exchanges/okx/) | CLOB CEX | Spot, Perpetual | `okx`, `okx_perpetual` | [![Sign up for OKX using ElevateTrading's referral link for a 20% discount!](https://img.shields.io/static/v1?label=Fee&message=%2d20%25&color=orange)](https://www.okx.com/join/1931920269) |
 | [XRP Ledger](https://elevate-trading.com/exchanges/xrpl/) | CLOB DEX | Spot | `xrpl` | - |
 
@@ -158,11 +158,11 @@ Currently, the master branch of ElevateTrading also includes the following excha
 ## Other ElevateTrading Repos
 
 * [Condor](https://github.com/Elevate-Trading/condor): Telegram Interface for ElevateTrading
-* [ElevateTrading API](https://github.com/Elevate-Trading/hummingbot-api): The central hub for running ElevateTrading trading bots
+* [ElevateTrading API](https://github.com/Elevate-Trading/elevatetrading-api): The central hub for running ElevateTrading trading bots
 * [ElevateTrading MCP](https://github.com/Elevate-Trading/mcp): Enables AI assistants like Claude and Gemini to interact with ElevateTrading for automated cryptocurrency trading across multiple exchanges.
 * [Quants Lab](https://github.com/Elevate-Trading/quants-lab): Jupyter notebooks that enable you to fetch data and perform research using ElevateTrading
 * [Gateway](https://github.com/Elevate-Trading/gateway): Typescript based API client for DEX connectors
-* [ElevateTrading Site](https://github.com/Elevate-Trading/hummingbot-site): Official documentation for ElevateTrading - we welcome contributions here too!
+* [ElevateTrading Site](https://github.com/Elevate-Trading/elevatetrading-site): Official documentation for ElevateTrading - we welcome contributions here too!
 
 ## Contributions
 

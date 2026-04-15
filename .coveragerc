@@ -1,0 +1,58 @@
+[run]
+source_pkgs = elevatetrading
+omit =
+        elevatetrading/core/gateway/*
+        elevatetrading/core/management/*
+        elevatetrading/client/config/config_helpers.py
+        elevatetrading/client/config/conf_migration.py
+        elevatetrading/client/config/security.py
+        elevatetrading/client/elevatetrading_application.py
+        elevatetrading/client/command/*
+        elevatetrading/client/settings.py
+        elevatetrading/client/ui/completer.py
+        elevatetrading/client/ui/layout.py
+        elevatetrading/client/tab/*
+        elevatetrading/client/ui/parser.py
+        elevatetrading/connector/derivative/position.py
+        elevatetrading/connector/derivative/dydx_v4_perpetual/*
+        elevatetrading/connector/derivative/dydx_v4_perpetual/data_sources/*
+        elevatetrading/connector/exchange/injective_v2/account_delegation_script.py
+        elevatetrading/connector/exchange/mexc/protobuf/*
+        elevatetrading/connector/exchange/paper_trade*
+        elevatetrading/connector/gateway/**
+        elevatetrading/connector/test_support/*
+        elevatetrading/core/utils/gateway_config_utils.py
+        elevatetrading/core/utils/kill_switch.py
+        elevatetrading/core/utils/wallet_setup.py
+        elevatetrading/connector/mock*
+        elevatetrading/strategy/*/start.py
+        elevatetrading/strategy/dev*
+        elevatetrading/user/user_balances.py
+        elevatetrading/connector/exchange/cube/cube_ws_protobufs/*
+        elevatetrading/connector/exchange/ndax/*
+        elevatetrading/strategy/amm_arb/*
+        elevatetrading/strategy_v2/backtesting/*
+dynamic_context = test_function
+branch = true
+
+[report]
+fail_under = 70
+precision = 2
+skip_empty = true
+exclude_lines =
+    @(abc\.)?abstractmethod
+    if TYPE_CHECKING:
+    pragma: no cover
+    if __name__ == .__main__.:
+    if 0:
+    raise AssertionError
+    raise NotImplementedError
+    if settings.DEBUG
+    except asyncio.exceptions.TimeoutError:
+
+[html]
+directory = coverage_html_report
+show_contexts = true
+
+[xml]
+output = coverage.xml
